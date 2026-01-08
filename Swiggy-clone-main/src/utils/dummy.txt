@@ -1,0 +1,10 @@
+https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=19.2799157&lng=72.8821935&restaurantId=410366&catalog_qa=undefined&submitAction=ENTER
+
+https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=19.2799157&lng=72.8821935&restaurantId=53762
+&catalog_qa=undefined&submitAction=ENTER
+
+
+
+Delhi (/mapi) --- working Api 
+
+const restaurantAPI= `https://www.swiggy.com/mapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=28.7040592&lng=77.10249019999999&restaurantId=${id}`;

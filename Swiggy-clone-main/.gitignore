@@ -1,0 +1,8 @@
+# Dependencies
+# node_modules
+# Build output
+dist
+# .parcel-cache
+.parcel-cache/
+src/dist/
+node_modules/
